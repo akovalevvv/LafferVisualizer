@@ -1,0 +1,37 @@
+# Каталоги сборки
+build/
+build-*/
+cmake-build-*/
+debug/
+release/
+
+# Настройки Qt Creator
+*.user
+*.user.*
+.qtcreator/
+
+# Файлы компиляции
+*.exe
+*.exe.manifest
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.pdb
+
+# Автоматически созданные файлы Qt
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+*_autogen/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Системные файлы
+Thumbs.db
+.DS_Store
